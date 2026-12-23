@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.derrick808rgb.nsetracker",
+      "sha256_cert_fingerprints": [
+        "A7:3F:00:41:B5:2E:92:95:AC:C9:4D:93:E3:BD:17:C2:9E:35:A2:35:30:50:3E:10:EE:A4:9D:6B:29:40:56:3F"
+      ]
+    }
+  }
+]
